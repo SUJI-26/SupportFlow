@@ -192,7 +192,7 @@ function Auth() {
                 : "Create an account"}
             </h2>
 
-            <p className="mt-2 text-sm text-gray-400">
+            <p className="mt-2 text-sm text-gray-400 ">
               {isLogin
                 ? "Sign in to your SupportFlow workspace."
                 : "Get started with SupportFlow."}
